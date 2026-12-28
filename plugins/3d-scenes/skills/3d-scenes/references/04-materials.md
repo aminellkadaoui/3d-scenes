@@ -32,3 +32,9 @@ Downloaded MacBook materials had Normal strength 1.0 → glittery grain on alumi
 
 ## Screen
 Image Texture → Emission (keep the approved strength, here 0.8), sRGB. If the mapping already has Scale (1,−1) + Location (0,1), orientation is correct — don't "fix" it.
+
+## Dark concrete that mirrors the hero, softly — Validated
+Rough concrete stays rough (.42–.60); the shine is a **separate coat**: Coat Weight 1, Coat IOR 2.0, Coat Roughness .07–.135, its own faint Bump. Albedo ≈ .165 with clouds of 1 m and marks of 20 cm. Lowering the base Roughness instead makes wet plastic. Lamps must not show in it: 05 §Soft lines. Code: `premium_dark_look.concrete()`.
+
+## Oak boards, gloss black paint, black glass — Validated
+Values in `looks/premium-dark-showroom.md`; code `boards()`, `oak()`, `paint()`, `black_glass()`. Strong grain seen from far away looks cheap: pull it 45 % toward one colour. Check which parts share a downloaded model's glass material: headlights often use the window glass and go dead when it is made black.

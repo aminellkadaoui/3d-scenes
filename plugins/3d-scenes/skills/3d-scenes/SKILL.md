@@ -1,6 +1,6 @@
 ---
 name: 3d-scenes
-description: Lead any Blender 3D scene/shot from idea to delivered render so it looks professional and cinematic (not AI slop), fast, using a deep knowledge base - art direction, composition, camera & lens, assets, PBR materials, motivated lighting, light linking ("track matte" lighting), environment & atmosphere, animation (turntable, match cut, AE-style speed graphs, camera rigs), EEVEE/Cycles rendering, noise & sharpness fixes, color management, compositing, QA - built from 30 analysed tutorials, 61 technique cards and field-tested production recipes. Use whenever the user wants to build, light, texture, animate, fix or render a Blender scene - "سوي مشهد", "مشهد 3D", "سوي لي سين في بلندر", "خل المشهد احترافي", "المشهد شكله AI", "حسّن الإضاءة/الخامات/الكمرة", "سوي له مات", "light sweep", "متش كت", "جراف الجبل", "النويز كثير", "الجودة ضعيفة", "الأرضية تعكس", "رندر", "cinematic shot", "product render", "turntable", "make this look real/premium" - even if they don't say "skill".
+description: Lead any Blender 3D scene/shot from idea to delivered render so it looks professional and cinematic (not AI slop), fast, using a deep knowledge base - art direction, composition, camera & lens, assets, PBR materials, motivated lighting, light linking ("track matte" lighting), environment & atmosphere, animation (turntable, match cut, AE-style speed graphs, camera rigs), EEVEE/Cycles rendering, noise & sharpness fixes, color management, compositing, QA - built from 30 analysed tutorials, 61 technique cards and field-tested production recipes. Use whenever the user wants to build, light, texture, animate, fix or render a Blender scene - "سوي مشهد", "مشهد 3D", "سوي لي سين في بلندر", "خل المشهد احترافي", "المشهد شكله AI", "حسّن الإضاءة/الخامات/الكمرة", "سوي له مات", "light sweep", "متش كت", "جراف الجبل", "النويز كثير", "الجودة ضعيفة", "الأرضية تعكس", "رندر", "cinematic shot", "product render", "turntable", "make this look real/premium", "زي هذه الصورة", "قلّد المشهد", "نفس جودة البورش", "خله فخم", "match this reference" - even if they don't say "skill".
 ---
 
 # 3D Scenes — the director
@@ -45,6 +45,9 @@ Problems → `references/09-troubleshooting.md` first, then the matching `knowle
 - Each card: Principle → Steps (starting values) → Use when / Avoid when → Failure signs → Cost → Conflicts → Test. Respect "Avoid when".
 - When sources disagree, the card records both; choose by the stated condition, and say which you chose.
 - Prefer `Validated`/`Proven` over `Extracted`. Using an `Extracted` value: check it on a representative frame.
+
+## The quality bar (user-approved look)
+**`looks/premium-dark-showroom.md` + `scripts/premium_dark_look.py`** = approved premium result, every number written down. When the user asks for a premium / فخم scene and gives no other look, start from it: keep its floor, soft lines, light groups and one warm surface against black; bring the new idea, hero and place. If they give a picture, match the picture (`references/02` §Make me a scene like this picture) and use this look's recipes as the starting values.
 
 ## Non-negotiables per pillar (details in `knowledge/`)
 - **Concept & composition** — one hero readable in 3 s; not dead-centre by accident (unless symmetric product); FG/MG/BG; value contrast puts the eye on the hero (grayscale + squint + 160 px thumbnail); negative space for captions.

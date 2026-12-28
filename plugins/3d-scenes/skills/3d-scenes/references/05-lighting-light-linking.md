@@ -40,3 +40,9 @@ Removing walls exposed the HDRI's softboxes in camera and in floor reflections. 
 - Solo a light (hide others in viewport) to see exactly what it does.
 - `light.data.spread` is ignored by EEVEE for area lights — use size/aim.
 - Effective power = Power × 2^Exposure.
+
+## Soft lines: light whose edge melts — Validated
+- One tube = a hard white bar in glass and paint. Use **five area lights inside one another** (10→48 cm wide, equal shares) and a Coat Roughness of ≈.075: the edge melts. Code: `premium_dark_look.soft_line()`.
+- **The floor mirrors the hero, not the lamps:** link the lines to the hero only, light the floor with a wide soft box hidden from reflections (Cycles `visible_glossy = False`, EEVEE `specular_factor = 0`), and hide visible lamp meshes from glossy rays.
+- Brighter behind the hero than in front of it: the floor falls dark toward the camera and the hero stands out.
+- Light linking is lost through a collection instance: the linked hero goes black.

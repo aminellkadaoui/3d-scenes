@@ -18,6 +18,16 @@ Convert references to numbers with ffmpeg + numpy (`scripts/ref_stats.py`):
 - Luminance p1 / p50 / p99, region means (top third = background, bottom third = floor, centre box = hero), mean RGB.
 - Diagnoses we made from numbers: background = 0.000 → "void" (needs a designed dark backdrop); floor brighter than hero (0.40 vs 0.38) → focal point lost; p99 0.42 → under-exposed; gallery p50 0.68 → high-key target.
 
+## "Make me a scene like this picture" — Proven
+Build nothing by eye. Order of work, each step before the next:
+1. **Camera and depth first.** Points on the picture's lines (wall bases, a corner, a known object) → `scripts/solve_camera.py` → lens, eye height, pitch, distances in metres. A guessed lens is the first reason a copy looks flat: guessed 33 mm, measured 47 mm.
+2. **Two cameras, one place:** one with the reference's own frame, only for comparing; one for the delivery format (crop with Lens + Shift, never by moving).
+3. **Read every surface before choosing a material:** rough or smooth? does it mirror *things* or only *lights*? is the mirror sharp or blurred? dark or light? how many centimetres is its pattern? does the light on it have a hard or a melting edge? Write the answers down, then set the numbers.
+4. **Light from its reflections:** where a line falls on glass or paint tells where the lamp stands.
+5. **Compare numbers after each change:** `scripts/compare_regions.py`, 10–13 regions, small Cycles frame (≈5 s). Largest difference first.
+6. Stuck on the same result twice? Stop turning the same knob; go back to step 3 for that surface.
+7. Textures and depth are approved before anything moves.
+
 ## Pulling frames from video references
 - Download via the user (private/age-gated Instagram needs their login; don't scrape with their session — ask them to send the file).
 - Many 3D reels show Viewport / Render / Timeline stacked: crop **only the render panel** (find it on one full frame, then `crop=w:h:x:y`).
