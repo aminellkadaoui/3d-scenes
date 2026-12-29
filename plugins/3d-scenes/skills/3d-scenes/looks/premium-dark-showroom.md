@@ -37,5 +37,5 @@ World almost black (.001). AgX – Medium High Contrast, exposure 0.
 Guessed lens (33 mm, the hero glued to the wall) · 7 cm slats · matte floor · floor mirroring the tubes as white bars · one hard tube per line · the window glass material on the headlights · white dots without glow. Each one is a default or a guess; the measured version fixed them one by one.
 
 ## Limits
-- Light linking does not hold when the set is shown as a **collection instance**: the hero goes black. Render the set's own scene.
+- Hero black when the set is shown as a **collection instance** in EEVEE: set **Light Threshold** to 0.00001 and the shadow pool to 1 GB before blaming light linking (it is lost only for lights inside the instance). Still black → render the set's own scene.
 - Checked in Cycles. EEVEE: raytracing on, and look at one real frame before promising the same floor.

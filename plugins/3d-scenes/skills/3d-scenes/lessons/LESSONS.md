@@ -51,5 +51,5 @@ Format: `- [YYYY-MM-DD] [area] Rule — evidence (project) — status`
 - [2026-12-29] [materials] Shiny concrete = rough base + clear coat (IOR 2.0, roughness .07–.135), not a low base roughness — premium-dark-showroom — Validated
 - [2026-12-29] [lighting] The floor must mirror the hero, not the lamps: soft lines linked to the hero, room light hidden from reflections — premium-dark-showroom — Validated
 - [2026-12-29] [lighting] Soft edge = five nested area lights + Coat Roughness .075; one tube reads as a hard white bar — premium-dark-showroom — Validated
-- [2026-12-29] [lighting] Light linking is lost when the set is drawn as a collection instance: the hero goes black — premium-dark-showroom — Proven
+- [2026-12-29] [lighting] Hero black when the set is drawn as a collection instance in EEVEE: the cause was the Light Threshold (→ 0.00001) and a small shadow pool (→ 1 GB), not light linking, which is lost only for lights inside the instance (corrects an earlier note) — premium-dark-showroom — Proven
 - [2026-12-29] [assets] Before blackening a car's windows, check that the headlights do not share that glass material — premium-dark-showroom — Proven
